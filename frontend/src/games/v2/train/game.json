@@ -1,0 +1,28 @@
+{
+  "id": "train",
+  "title": "내릴게요",
+  "en": "NEXT STOP",
+  "short": "졸아도 내릴 역은 지켜라",
+  "tagline": "꾸벅꾸벅 출퇴근길 — 꾹 누르면 꿀잠, 내릴 역은 놓치지 마라",
+  "share": "꾸벅꾸벅 출퇴근길 — 꾹 누르면 꿀잠, 내릴 역은 놓치지 마라. 하루 노선 셋 2~3분",
+  "about": [
+    "출퇴근 지하철에서 꾸벅꾸벅 조는 짧은 타이밍 게임입니다.",
+    "화면을 꾹 누르고 있으면 꿀잠, 손을 떼면 깹니다. 안내 방송과 창밖을 보고 내릴 역을 놓치지 마세요.",
+    "하루 노선 셋, 한 판은 2~3분.",
+    "로그인 없이 휴대폰 브라우저에서 바로 할 수 있어요."
+  ],
+  "status": "live",
+  "time": "2~3분",
+  "categories": ["퍼즐"],
+  "tone": "cold",
+  "color": "#6aa8ff",
+  "background": "#0b1020",
+  "images": {
+    "card": "/train/img/cover.webp",
+    "share": "/train/og.jpg",
+    "icon": "/train/icon-192.png",
+    "icon512": "/train/icon-512.png"
+  },
+  "hash": "/train",
+  "standalone": true
+}

@@ -1,0 +1,18 @@
+{
+  "name": "내릴게요",
+  "short_name": "내릴게요",
+  "description": "꾸벅꾸벅 출퇴근길 — 꾹 누르면 꿀잠, 내릴 역은 놓치지 마라",
+  "lang": "ko",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "categories": ["games"],
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}

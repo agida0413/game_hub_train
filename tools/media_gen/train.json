@@ -1,0 +1,23 @@
+{
+  "style": "Photorealistic high-quality photograph for a calm commuter game. Generic fictional modern commuter train carriage interior, soft warm-neutral overhead lighting, grey-blue bench upholstery, sharp focus on the subject, shallow depth of field, natural colors. Absolutely NO text, NO letters, NO numbers, NO logos, NO signage, NO route maps, NO line colors, NO priority-seat or pregnancy symbols, NO watermark. TIGHT FRAMING: the top edge of the frame cuts across the person's chest just below the shoulders, so the head, neck and face are completely outside the frame. Hands and belongings in the center. ",
+  "images": {
+    "seats": {"aspect": "4:3", "prompt": "View across the aisle of an empty long bench seat row with six evenly spaced seats, handrails above, windows behind with soft blurred daylight city, no people."},
+    "cover": {"aspect": "9:16", "prompt": "One open empty seat on the bench in the foreground in warm evening light, window behind with blurred city lights, cozy and inviting, cinematic, no people."},
+    "p_briefcase": {"aspect": "3:4", "prompt": "Seated commuter from chest to knees, hands resting on a plain leather briefcase on the lap, dark grey suit sleeves."},
+    "p_grocery": {"aspect": "3:4", "prompt": "Seated person from chest to knees holding a plain fabric grocery shopping bag with fresh vegetables on the lap, casual jacket."},
+    "p_gym": {"aspect": "3:4", "prompt": "Seated person from chest to knees with a plain sports duffel bag on the lap, hands on the zipper, track jacket."},
+    "p_laptop": {"aspect": "3:4", "prompt": "Seated person from chest to knees with an open laptop on the lap, screen turned away and dark, hands on the keyboard."},
+    "p_book": {"aspect": "3:4", "prompt": "Seated person from chest to knees holding an open paperback book with blank pages, knit cardigan."},
+    "p_flowers": {"aspect": "3:4", "prompt": "Seated person from chest to knees holding a small bouquet of fresh flowers wrapped in plain kraft paper, wool coat."},
+    "p_backpack": {"aspect": "3:4", "prompt": "Seated person from chest to knees hugging a plain backpack on the lap with both arms, hoodie."},
+    "p_umbrella": {"aspect": "3:4", "prompt": "Seated person from chest to knees holding a closed folded umbrella upright between the knees, raincoat with a few raindrops."},
+    "p_coffee": {"aspect": "3:4", "prompt": "Seated person from chest to knees holding a plain unprinted paper takeaway coffee cup with both hands, shirt sleeves."},
+    "p_tote": {"aspect": "3:4", "prompt": "Seated person from chest to knees with a plain unprinted canvas tote bag on the lap, hands holding the straps."},
+    "p_phone": {"aspect": "3:4", "prompt": "Seated person from chest to knees holding a smartphone with a dark screen in both hands, a thin earphone cable visible."},
+    "p_box": {"aspect": "3:4", "prompt": "Seated person from chest to knees with a small plain brown parcel box on the lap, no label and no print."}
+  },
+  "music": {
+    "ride": {"long": true, "prompt": "Instrumental only, no vocals. Seamless two minute loop, steady rhythmic train-on-rails groove at about 96 bpm, soft muted percussion imitating wheel clicks, warm mellow electric piano and light bass, calm commuter mood, mildly playful, no strong melodic hook, loop-friendly."},
+    "seat": {"long": false, "prompt": "Instrumental only, no vocals. Thirty second relieved and cozy sit-down feeling: a small bright chime at the start, gentle warm piano and soft strings, slow resolving ending."}
+  }
+}
